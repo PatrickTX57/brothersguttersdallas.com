@@ -22,12 +22,14 @@ header{background:var(--navy);color:#fff}
 .logo{width:clamp(170px,30vw,260px);height:auto;display:block}
 .cc{width:min(100%,280px);height:auto;border-radius:14px;display:block;margin:0 0 20px}
 .call{font-weight:800;text-decoration:none;background:var(--fallow);color:var(--navy);padding:10px 16px;border-radius:999px;white-space:nowrap}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center;padding:36px 20px 44px;max-width:1100px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;padding:36px 20px 44px;max-width:1100px;margin:0 auto}
 .hero h1{font-size:clamp(34px,5vw,52px);color:#fff}
 .hero p{color:#d7dfe6;font-size:18px;max-width:34em;margin:16px 0 0}
 .stars{margin-top:18px;color:var(--antique);font-weight:700}
 .stars span{color:var(--fallow);letter-spacing:2px}
-.hero svg{width:100%;height:auto}
+.proof{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.proof li{background:#fff;color:var(--navy);border-radius:12px;padding:16px 20px;font:700 22px/1.2 "Zilla Slab",Rockwell,serif;display:flex;gap:12px;align-items:center}
+.proof li::before{content:"✓";color:var(--fallow);font-weight:800}
 section{padding:48px 0}
 h2{font-size:clamp(28px,4vw,40px);color:light-dark(var(--navy),#fff)}
 .lead{color:var(--soft);margin:10px 0 26px;max-width:40em}
@@ -54,7 +56,7 @@ h2{font-size:clamp(28px,4vw,40px);color:light-dark(var(--navy),#fff)}
 footer{background:var(--navy);color:#c9d3db;padding:32px 0;font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 footer strong{color:#fff}
-@media(max-width:760px){.hero,.care,.price{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:420px}}
+@media(max-width:760px){.hero,.care,.price{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -69,23 +71,7 @@ footer strong{color:#fff}
       <p>Here is everything that comes with a Brothers Gutters cleaning, so you know exactly what you're getting before we arrive.</p>
       <div class="stars"><span>★★★★★</span> 4.9 stars from 500+ Google reviews</div>
     </div>
-    <svg viewBox="0 0 420 300" role="img" aria-label="A house with clean gutters, a downspout with flowing water, and a checklist">
-      <rect x="0" y="0" width="420" height="300" rx="18" fill="#1a3459"/>
-      <polygon points="60,140 210,50 360,140" fill="#748A99"/>
-      <rect x="70" y="138" width="280" height="12" rx="3" fill="#BD9168"/>
-      <rect x="85" y="150" width="250" height="120" fill="#FBE9DA"/>
-      <rect x="185" y="200" width="50" height="70" fill="#122B4E"/>
-      <rect x="110" y="175" width="45" height="38" fill="#9fb3c2"/><rect x="265" y="175" width="45" height="38" fill="#9fb3c2"/>
-      <rect x="340" y="146" width="10" height="118" fill="#BD9168"/>
-      <path d="M350 262 q14 4 24 18" stroke="#8fd0ff" stroke-width="6" fill="none" stroke-linecap="round"/>
-      <circle cx="385" cy="285" r="5" fill="#8fd0ff"/>
-      <g transform="translate(24,24)">
-        <rect width="128" height="74" rx="10" fill="#F8F8F8"/>
-        <text x="14" y="26" font-family="Nunito Sans,sans-serif" font-weight="800" font-size="13" fill="#122B4E">✓ Cleaned</text>
-        <text x="14" y="46" font-family="Nunito Sans,sans-serif" font-weight="800" font-size="13" fill="#122B4E">✓ Inspected</text>
-        <text x="14" y="66" font-family="Nunito Sans,sans-serif" font-weight="800" font-size="13" fill="#122B4E">✓ Photographed</text>
-      </g>
-    </svg>
+    <ul class="proof"><li>Cleaned</li><li>Inspected</li><li>Photographed</li></ul>
   </div>
 </header>
 
