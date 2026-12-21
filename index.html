@@ -21,17 +21,16 @@ header{background:var(--navy);color:#fff}
 .bar{background:#fff;border-bottom:4px solid var(--fallow)}
 .logo{width:clamp(170px,30vw,260px);height:auto;display:block}
 .side{display:grid;gap:18px;justify-items:center}
-.badge{width:min(100%,300px);height:auto;display:block}
-.side .proof{width:min(100%,320px)}
+.badge{width:min(100%,340px);height:auto;display:block}
 .call{font-weight:800;text-decoration:none;background:var(--fallow);color:var(--navy);padding:10px 16px;border-radius:999px;white-space:nowrap}
 .hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;padding:36px 20px 44px;max-width:1100px;margin:0 auto}
 .hero h1{font-size:clamp(34px,5vw,52px);color:#fff}
 .hero p{color:#d7dfe6;font-size:18px;max-width:34em;margin:16px 0 0}
 .stars{margin-top:18px;color:var(--antique);font-weight:700}
 .stars span{color:var(--fallow);letter-spacing:2px}
-.proof{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.proof li{background:#fff;color:var(--navy);border-radius:12px;padding:16px 20px;font:700 22px/1.2 "Zilla Slab",Rockwell,serif;display:flex;gap:12px;align-items:center}
-.proof li::before{content:"✓";color:var(--fallow);font-weight:800}
+.proof{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.proof li{background:var(--navy);color:#fff;border-radius:12px;padding:16px 12px;font:700 clamp(17px,2.2vw,22px)/1.2 "Zilla Slab",Rockwell,serif;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center}
+.proof li::before{content:"✓";color:var(--fallow);font-weight:800;font-size:28px;line-height:1}
 section{padding:48px 0}
 h2{font-size:clamp(28px,4vw,40px);color:light-dark(var(--navy),#fff)}
 .lead{color:var(--soft);margin:10px 0 26px;max-width:40em}
@@ -75,7 +74,6 @@ footer strong{color:#fff}
     </div>
     <div class="side">
       <img class="badge" src="complete-care.png" alt="The Brothers that just do Gutters Complete Care" width="520" height="478">
-      <ul class="proof"><li>Cleaned</li><li>Inspected</li><li>Photographed</li></ul>
     </div>
   </div>
 </header>
@@ -85,6 +83,7 @@ footer strong{color:#fff}
     <div>
       <h2>Complete Care</h2>
       <p class="lead">Our standard for gutter maintenance. Your home deserves more than a quick clean.</p>
+      <ul class="proof"><li>Cleaned</li><li>Inspected</li><li>Photographed</li></ul>
       <blockquote>"With Complete Care, you aren't just getting clear gutters. You're getting a full health check for your home, with photo-verified results and expert recommendations you can trust."</blockquote>
     </div>
     <ul>
