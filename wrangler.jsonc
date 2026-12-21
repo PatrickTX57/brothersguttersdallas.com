@@ -1,0 +1,10 @@
+{
+  // Static site for brothersguttersdallas.com, deployed by Cloudflare Workers Builds on every push to main.
+  "name": "brothersguttersdallas-com",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
