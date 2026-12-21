@@ -20,7 +20,9 @@ header{background:var(--navy);color:#fff}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;max-width:1100px;margin:0 auto;flex-wrap:wrap}
 .bar{background:#fff;border-bottom:4px solid var(--fallow)}
 .logo{width:clamp(170px,30vw,260px);height:auto;display:block}
-.badge{width:min(100%,360px);height:auto;display:block;justify-self:center}
+.side{display:grid;gap:18px;justify-items:center}
+.badge{width:min(100%,300px);height:auto;display:block}
+.side .proof{width:min(100%,320px)}
 .call{font-weight:800;text-decoration:none;background:var(--fallow);color:var(--navy);padding:10px 16px;border-radius:999px;white-space:nowrap}
 .hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;padding:36px 20px 44px;max-width:1100px;margin:0 auto}
 .hero h1{font-size:clamp(34px,5vw,52px);color:#fff}
@@ -71,7 +73,10 @@ footer strong{color:#fff}
       <p>Here is everything that comes with a Brothers Gutters cleaning, so you know exactly what you're getting before we arrive.</p>
       <div class="stars"><span>★★★★★</span> 4.9 stars from 500+ Google reviews</div>
     </div>
-    <img class="badge" src="complete-care.png" alt="The Brothers that just do Gutters Complete Care" width="520" height="478">
+    <div class="side">
+      <img class="badge" src="complete-care.png" alt="The Brothers that just do Gutters Complete Care" width="520" height="478">
+      <ul class="proof"><li>Cleaned</li><li>Inspected</li><li>Photographed</li></ul>
+    </div>
   </div>
 </header>
 
